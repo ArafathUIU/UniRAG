@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+chroma_data/
+*.db
+node_modules/
+.next/
+dist/
+.vscode/
+.idea/
+*.log
+.DS_Store
+coverage/
+.pytest_cache/
