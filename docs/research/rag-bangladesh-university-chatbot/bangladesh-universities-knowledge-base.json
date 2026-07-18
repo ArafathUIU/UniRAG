@@ -1,0 +1,649 @@
+{
+  "knowledge_base": {
+    "title": "Bangladesh University Information Knowledge Base",
+    "description": "Comprehensive data on 11 Bangladeshi universities for a RAG chatbot",
+    "last_updated": "2026-07-18",
+    "total_universities": 11,
+    "universities": [
+      {
+        "name": "University of Dhaka",
+        "abbreviation": "DU",
+        "established": "1 July 1921",
+        "type": "public",
+        "location": "Dhaka-1000, Bangladesh",
+        "website": "https://www.du.ac.bd/",
+        "students_count": "37,018 regular + 170,100+ affiliated",
+        "faculty_count": "1,992",
+        "departments_count": 83,
+        "schools_faculties": [
+          "Faculty of Arts",
+          "Faculty of Science",
+          "Faculty of Law",
+          "Faculty of Business Studies",
+          "Faculty of Social Sciences",
+          "Faculty of Biological Sciences",
+          "Faculty of Pharmacy",
+          "Faculty of Earth and Environmental Sciences",
+          "Faculty of Engineering and Technology",
+          "Faculty of Fine Art",
+          "Faculty of Education",
+          "Faculty of Medicine",
+          "Faculty of Postgraduate Medical Sciences and Research"
+        ],
+        "institutes": 13,
+        "research_centers": 56,
+        "programs_offered": [
+          "Arts & Humanities (Bengali, English, History, Philosophy, etc.)",
+          "Social Sciences (Economics, Political Science, Sociology, IR, etc.)",
+          "Science (Physics, Chemistry, Mathematics, Statistics, etc.)",
+          "Business Studies (Accounting, Finance, Marketing, Management)",
+          "Law (LLB, LLM)",
+          "Engineering (CSE, EEE, Nuclear Engineering, etc.)",
+          "Biological Sciences (Biochemistry, Microbiology, Botany, Zoology, etc.)",
+          "Pharmacy",
+          "Earth & Environmental Sciences (Geology, Geography, Oceanography, etc.)",
+          "Fine Arts (Drawing, Painting, Sculpture, Graphic Design, etc.)",
+          "Education",
+          "Medicine (MBBS, etc.)"
+        ],
+        "rankings": [
+          "QS World University Rankings 2026: #584",
+          "THE World University Rankings 2026: 801-1000",
+          "QS Asia: #132 (2026)",
+          "#1 in Bangladesh (EduRank)"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) of Bangladesh",
+          "Association of Commonwealth Universities (ACU)"
+        ],
+        "vision": "Create a world-class educational ecosystem that enables individuals to act as dynamic human capital and ethical leaders for a sustainable future.",
+        "contact": {
+          "phone": "+88-09666911463",
+          "email": "vcoffice@du.ac.bd",
+          "address": "Administrative Building, Dhaka-1000, Bangladesh"
+        },
+        "key_facts": [
+          "Oldest university in Bangladesh (est. 1921)",
+          "Played central role in Language Movement (1952) and Liberation War (1971)",
+          "Alumni include Nobel laureate Muhammad Yunus",
+          "13 faculties, 83 departments, 13 institutes, 56 research centers",
+          "20 residential halls, campus spans 275 acres",
+          "Home to UNESCO-recognized Mangal Shobhajatra",
+          "Library: largest in Bangladesh with 617,000+ volumes"
+        ]
+      },
+      {
+        "name": "Bangladesh University of Engineering and Technology",
+        "abbreviation": "BUET",
+        "established": "1876 (as Dacca Survey School); university status 1962",
+        "type": "public",
+        "location": "Palashi, Dhaka-1000, Bangladesh",
+        "website": "https://www.buet.ac.bd/",
+        "students_count": "~9,234 (5,636 UG, 3,598 PG)",
+        "faculty_count": 579,
+        "departments_count": 18,
+        "schools_faculties": [
+          "Faculty of Chemical and Materials Engineering",
+          "Faculty of Civil Engineering",
+          "Faculty of Electrical and Electronic Engineering",
+          "Faculty of Science",
+          "Faculty of Mechanical Engineering",
+          "Faculty of Architecture and Planning"
+        ],
+        "institutes": 8,
+        "research_centers": "8 institutes including IWFM, IICT, ARI, IESD, INPE, IRAB",
+        "programs_offered": [
+          "Chemical Engineering, Materials & Metallurgical Engineering",
+          "Civil Engineering, Water Resources Engineering",
+          "Electrical & Electronic Engineering, Computer Science & Engineering, Biomedical Engineering",
+          "Mechanical Engineering, Naval Architecture, Industrial & Production Engineering",
+          "Architecture, Urban & Regional Planning",
+          "Chemistry, Mathematics, Physics"
+        ],
+        "rankings": [
+          "QS World University Rankings 2026: #761-770 (#1 in Bangladesh)",
+          "THE World University Rankings 2026: 1001-1200",
+          "QS Asia Rankings 2026: #165 (#1 in Bangladesh)",
+          "EduRank 2026: #2 in Bangladesh, #1209 globally"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) of Bangladesh",
+          "Institution of Engineers, Bangladesh (IEB)",
+          "Institute of Architects Bangladesh (IAB)",
+          "Association of Commonwealth Universities (ACU)"
+        ],
+        "vision": "To be a leader in education, research and innovation in science, engineering, and technology for a sustainable future.",
+        "contact": {
+          "phone": "+880-2-55167100",
+          "email": "regtr@regtr.buet.ac.bd",
+          "address": "Palashi, Dhaka-1000, Bangladesh"
+        },
+        "key_facts": [
+          "Oldest engineering institution in Bangladesh (1876)",
+          "Premier engineering university - consistently ranked #1",
+          "Only 1,305 undergraduate seats/year, highly competitive",
+          "91.37-acre campus in central Dhaka",
+          "Developed OxyJet CPAP ventilator during COVID-19",
+          "Alumni include top engineers and policymakers"
+        ]
+      },
+      {
+        "name": "Shahjalal University of Science and Technology",
+        "abbreviation": "SUST",
+        "established": "25 August 1986 (academic activities began 13 Feb 1991)",
+        "type": "public",
+        "location": "Kumargaon, Sylhet-3114, Bangladesh",
+        "website": "https://www.sust.edu/",
+        "students_count": "~12,596",
+        "faculty_count": "~597",
+        "departments_count": 28,
+        "schools_faculties": [
+          "School of Agriculture and Mineral Sciences",
+          "School of Applied Sciences and Technology",
+          "School of Life Sciences",
+          "School of Management and Business Administration",
+          "School of Medical Sciences",
+          "School of Physical Sciences",
+          "School of Social Sciences"
+        ],
+        "institutes": null,
+        "research_centers": null,
+        "programs_offered": [
+          "CSE, EEE, Civil & Environmental Engineering, Mechanical Engineering",
+          "Chemical Engineering, Industrial & Production Engineering",
+          "Software Engineering, Petroleum & Mining Engineering",
+          "Food Engineering & Tea Technology",
+          "Architecture",
+          "Genetic Engineering & Biotechnology, Biochemistry",
+          "Forestry & Environmental Science",
+          "Physics, Chemistry, Mathematics, Statistics, Oceanography",
+          "Economics, Anthropology, Sociology, English, Bangla",
+          "MBA"
+        ],
+        "rankings": [
+          "QS World University Rankings: 1201-1400 (2026)",
+          "THE World University Rankings: 1201-1500 (2026)",
+          "QS Asia Rankings: 337 (2026)",
+          "#5 in Bangladesh (Uniranks 2026)"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) of Bangladesh",
+          "Institution of Engineers, Bangladesh (IEB)",
+          "Institute of Architects Bangladesh (IAB)",
+          "Association of Commonwealth Universities (ACU)"
+        ],
+        "vision": "To be a leading centre of excellence in science and technology with strong national commitment and significant international impact.",
+        "contact": {
+          "phone": "+880-821-713491",
+          "email": "registrar@sust.edu",
+          "address": "Kumargaon, Sylhet-3114, Bangladesh"
+        },
+        "key_facts": [
+          "First specialized science and technology university in Bangladesh",
+          "First to adopt American credit/semester system in Bangladesh",
+          "First to provide free Wi-Fi across entire campus",
+          "Known as 'Stanford of the East'",
+          "NASA Space Apps Challenge world champion (2018)",
+          "Acceptance rate ~1.9% (highly competitive)",
+          "320-acre campus"
+        ]
+      },
+      {
+        "name": "Jahangirnagar University",
+        "abbreviation": "JU",
+        "established": "20 August 1970 (formally launched 12 Jan 1971)",
+        "type": "public",
+        "location": "Savar, Dhaka-1342, Bangladesh",
+        "website": "https://juniv.edu/",
+        "students_count": "~17,212",
+        "faculty_count": "~755",
+        "departments_count": 36,
+        "schools_faculties": [
+          "Faculty of Arts & Humanities",
+          "Faculty of Mathematical & Physical Sciences",
+          "Faculty of Social Sciences",
+          "Faculty of Biological Sciences",
+          "Faculty of Business Studies",
+          "Faculty of Law"
+        ],
+        "institutes": "IBA, IIT, IRS, ICLC",
+        "research_centers": null,
+        "programs_offered": [
+          "English, Bangla, History, Philosophy, Archaeology, Fine Arts, Drama",
+          "CSE, Physics, Chemistry, Mathematics, Statistics & Data Science, Environmental Sciences",
+          "Economics, Anthropology, Geography, Government & Politics, Public Administration",
+          "Botany, Zoology, Pharmacy, Microbiology, Biochemistry, Biotechnology",
+          "BBA, LLB (Hons)",
+          "MBA, MSc, MPhil, PhD programs"
+        ],
+        "rankings": [
+          "THE World University Rankings 2026: 801-1000 (#1 in Bangladesh)",
+          "THE Asia Rankings: 301-350 (#1 in Bangladesh)",
+          "QS World University Rankings: 1201-1400",
+          "QS Asia Rankings: 294 (2025)"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) of Bangladesh",
+          "Association of Commonwealth Universities (ACU)"
+        ],
+        "vision": "Promoting and advancing world-class higher education.",
+        "contact": {
+          "phone": "02224491045-51",
+          "email": "registrar@juniv.edu",
+          "address": "Savar, Dhaka-1342, Bangladesh"
+        },
+        "key_facts": [
+          "Only fully residential public university in Bangladesh",
+          "697.56-acre campus - one of the most picturesque",
+          "Reserves ~50% of seats for female students (unique in BD)",
+          "First woman VC in Bangladesh (Prof. Farzana Islam, 2014)",
+          "Home to one of the tallest Shaheed Minars in the country (71 ft)",
+          "Only university in BD with dedicated butterfly fair",
+          "22 residential halls"
+        ]
+      },
+      {
+        "name": "North South University",
+        "abbreviation": "NSU",
+        "established": "1992",
+        "type": "private",
+        "location": "Bashundhara, Dhaka-1229, Bangladesh",
+        "website": "https://www.northsouth.edu/",
+        "students_count": "~26,000",
+        "faculty_count": "~1,291 (incl. adjunct); ~329 core full-time",
+        "departments_count": 16,
+        "schools_faculties": [
+          "School of Business and Economics (SBE)",
+          "School of Engineering & Physical Sciences (SEPS)",
+          "School of Humanities & Social Sciences (SHSS)",
+          "School of Health & Life Sciences (SHLS)"
+        ],
+        "institutes": "NSU Genome Research Institute (NGRI)",
+        "research_centers": null,
+        "programs_offered": [
+          "BBA, MBA & Executive MBA",
+          "CSE, EEE, Electronics & Telecommunication Engineering",
+          "Civil & Environmental Engineering",
+          "Architecture",
+          "English, Law",
+          "Biochemistry & Biotechnology, Microbiology",
+          "Environmental Science, Pharmacy",
+          "MPH, Economics, Development Studies",
+          "Public Policy & Governance"
+        ],
+        "rankings": [
+          "QS World University Rankings 2026: #951-1000",
+          "THE World University Rankings 2026: #801-1000",
+          "QS Asia 2026: #149",
+          "THE: #1 Private University in Bangladesh",
+          "THE: #1 in Bangladesh (Young University Rankings)"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) Bangladesh",
+          "ACBSP — first in Bangladesh",
+          "BAETE/IEB (engineering accreditation)"
+        ],
+        "vision": "To be and remain a center of excellence in higher education, gaining recognition nationally and globally.",
+        "contact": {
+          "phone": "+880-2-55668200",
+          "email": "registrar@northsouth.edu",
+          "address": "Plot #15, Block #B, Bashundhara, Dhaka-1229, Bangladesh"
+        },
+        "key_facts": [
+          "First private university in Bangladesh (1992)",
+          "Largest private university (~26,000 students)",
+          "First fully automated library in Bangladesh with RFID",
+          "First Bangladeshi university with ACBSP accreditation",
+          "Alumni include Pathao co-founder Hussain Elius",
+          "First genomic research institute in Bangladesh (NGRI)"
+        ]
+      },
+      {
+        "name": "Daffodil International University",
+        "abbreviation": "DIU",
+        "established": "24 January 2002",
+        "type": "private",
+        "location": "Savar, Dhaka-1216, Bangladesh",
+        "website": "https://daffodilvarsity.edu.bd/",
+        "students_count": "~22,000",
+        "faculty_count": "~1,000+",
+        "departments_count": "~28",
+        "schools_faculties": [
+          "Faculty of Science and Information Technology",
+          "Faculty of Engineering",
+          "Faculty of Business and Entrepreneurship",
+          "Faculty of Humanities and Social Sciences",
+          "Faculty of Health and Life Sciences",
+          "Faculty of Agriculture Sciences",
+          "Faculty of Graduate Studies"
+        ],
+        "institutes": null,
+        "research_centers": null,
+        "programs_offered": [
+          "CSE, Software Engineering, EEE",
+          "Textile Engineering, Civil Engineering, Architecture",
+          "BBA, MBA, Accounting, Finance, Marketing",
+          "Tourism & Hospitality Management",
+          "Pharmacy, Public Health",
+          "Environmental Science, Nutrition & Food Engineering",
+          "Robotics & Mechatronics Engineering",
+          "Multimedia & Creative Technology",
+          "English, Law, Agricultural Science, Fisheries"
+        ],
+        "rankings": [
+          "#1 in Bangladesh (THE World University Rankings 2025)",
+          "THE 2026: 801-1000",
+          "Global Top-20 in SDG 4, Top-40 in SDG 8",
+          "EduRank: #8 in Bangladesh, #2645 globally"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) of Bangladesh",
+          "Member of IAU, ACU, IEEE, AUAP, UNAI"
+        ],
+        "vision": "Becoming a globally recognized center of excellence through innovative, learner-centric, technology-driven education and impactful research.",
+        "contact": {
+          "phone": "+8802224441833",
+          "email": "info@daffodilvarsity.edu.bd",
+          "address": "Daffodil Smart City, Birulia, Savar, Dhaka-1216, Bangladesh"
+        },
+        "key_facts": [
+          "Largest private university campus in BD (~360 acres)",
+          "First 'Green Campus' initiative in Bangladesh",
+          "One-student-one-laptop scheme for all students",
+          "600+ global partnerships",
+          "55,000+ alumni across 19 countries",
+          "Up to 100% tuition scholarship",
+          "Research partners: Microsoft, IEEE, WHO, Google, AWS, Nestlé",
+          "Branch campus in Ras Al Khaimah, UAE"
+        ]
+      },
+      {
+        "name": "BRAC University",
+        "abbreviation": "BRACU",
+        "established": "2001 (inaugurated 16 June 2001)",
+        "type": "private",
+        "location": "Merul Badda, Dhaka 1212, Bangladesh",
+        "website": "https://www.bracu.ac.bd/",
+        "students_count": "21,000+",
+        "faculty_count": 649,
+        "departments_count": "~20 schools/departments/institutes",
+        "schools_faculties": [
+          "BRAC Business School (BBS)",
+          "BRAC James P Grant School of Public Health (JPGSPH)",
+          "BSRM School of Engineering",
+          "School of Architecture & Design (SoAD)",
+          "School of Data & Computational Sciences",
+          "School of Fashion & Design",
+          "School of General Education",
+          "School of Humanities & Social Sciences",
+          "School of Law (SoL)",
+          "School of Life Sciences (SLS)",
+          "School of Pharmacy"
+        ],
+        "institutes": "BRAC Development Institute (BDI), Brac Institute of Educational Development, BRAC Institute of Languages (BIL)",
+        "research_centers": null,
+        "programs_offered": [
+          "BBA, MBA & Executive MBA",
+          "CSE, EEE, Architecture",
+          "Law (LLB)",
+          "Economics, English, Anthropology",
+          "Microbiology, Biotechnology, Pharmacy",
+          "Mathematics, Physics",
+          "Public Health (MPH), Development Studies"
+        ],
+        "rankings": [
+          "QS World University Rankings 2026: 1201-1400",
+          "THE World University Rankings 2026: 1001-1200",
+          "QS Asia: #260 (2026)",
+          "#5 in Bangladesh (EduRank 2026)"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) of Bangladesh",
+          "AACSB (Business School)",
+          "Bar Council of Bangladesh (Law)",
+          "Institution of Engineers Bangladesh (IEB)",
+          "Pharmacy Council of Bangladesh (PCB)"
+        ],
+        "vision": "To be a leading university of the Global South that reimagines excellence for the future.",
+        "contact": {
+          "phone": "+88 09638464646",
+          "email": "info@bracu.ac.bd",
+          "address": "Kha 224 Pragati Sarani, Merul Badda, Dhaka 1212, Bangladesh"
+        },
+        "key_facts": [
+          "Founded by Sir Fazle Hasan Abed (founder of BRAC, world's largest NGO)",
+          "American liberal arts college model",
+          "Permanent campus designed by WOHA (Singapore), won LafargeHolcim Award",
+          "Sustainable campus inspired by Sundarbans",
+          "Students from 27 countries",
+          "26,000+ graduates",
+          "First fully digitized library in Bangladesh (Ayesha Abed Library)"
+        ]
+      },
+      {
+        "name": "American International University-Bangladesh",
+        "abbreviation": "AIUB",
+        "established": "1994 (as AMA International University-Bangladesh, renamed 2001)",
+        "type": "private",
+        "location": "Kuratoli, Khilkhet, Dhaka 1229, Bangladesh",
+        "website": "https://www.aiub.edu/",
+        "students_count": "13,515",
+        "faculty_count": "510+",
+        "departments_count": 21,
+        "schools_faculties": [
+          "Faculty of Arts & Social Sciences (FASS)",
+          "Faculty of Business Administration (FBA)",
+          "Faculty of Engineering (FE)",
+          "Faculty of Health and Life Sciences (FHLS)",
+          "Faculty of Science and Technology (FST)"
+        ],
+        "institutes": null,
+        "research_centers": null,
+        "programs_offered": [
+          "English, Media & Mass Communication, Law, Economics",
+          "BBA, MBA, Executive MBA",
+          "Architecture",
+          "CSE, EEE, Industrial & Production Engineering",
+          "Data Science, Computer Network & Cyber Security, Computer Engineering",
+          "Pharmacy",
+          "Development Studies, Public Health"
+        ],
+        "rankings": [
+          "QS Global MBA Rankings 2026: #251-300 (#1 in Bangladesh)",
+          "QS Executive MBA Asia 2026: #27 in Asia",
+          "THE World University Rankings 2026: #1201-1500",
+          "THE Computer Science 2025: #801-1000",
+          "THE Sustainability Impact Ratings 2026: #2 in Bangladesh"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) of Bangladesh",
+          "Institute of Engineers, Bangladesh (IEB)",
+          "Institute of Architects, Bangladesh (IAB)",
+          "PAASCU (Philippines)",
+          "Bangladesh Accreditation Council (BAC)"
+        ],
+        "vision": "To continuously transform students to become innovative and globally competitive with excellent, state-of-the-art academic knowledge and skills.",
+        "contact": {
+          "phone": "+88 02 841 4046-9",
+          "email": "info@aiub.edu",
+          "address": "408/1, Kuratoli, Khilkhet, Dhaka 1229, Bangladesh"
+        },
+        "key_facts": [
+          "Founded as joint venture with AMA Computer University (Philippines)",
+          "Permanent campus: 12 acres (2017)",
+          "41,226+ total graduates",
+          "Largest virtual lab setup in South Asia",
+          "First/only BD university in QS Global MBA Rankings 2026",
+          "TOEFL and GMAT test center",
+          "Alumni: Zaheed Sabur (first BD director at Google), Shakib Al Hasan (cricket captain)"
+        ]
+      },
+      {
+        "name": "BGMEA University of Fashion & Technology",
+        "abbreviation": "BUFT",
+        "established": "14 March 2012 (originally BIFT in 1999)",
+        "type": "private",
+        "location": "Nishatnagar, Turag, Dhaka-1230, Bangladesh",
+        "website": "https://buft.edu.bd/",
+        "students_count": "6,000+",
+        "faculty_count": "200+",
+        "departments_count": 14,
+        "schools_faculties": [
+          "Faculty of Textile Engineering (FTE)",
+          "Faculty of Apparel Studies (FAS)",
+          "Faculty of Fashion Studies (FFS)",
+          "Faculty of Engineering Studies (FES)",
+          "Faculty of Arts & Social Science (FASS)",
+          "Faculty of Business Studies (FBS)",
+          "Faculty of Sciences (FS)"
+        ],
+        "institutes": null,
+        "research_centers": null,
+        "programs_offered": [
+          "Textile Engineering, Textile Engineering & Management, Knitwear Engineering",
+          "Apparel Merchandising & Management, Apparel Manufacturing & Technology",
+          "Fashion Design & Technology, Fashion Studies",
+          "CSE, Industrial Engineering",
+          "BBA, English, Environmental Science",
+          "MBA in Apparel Merchandising"
+        ],
+        "rankings": [
+          "Webometrics: #11270 world, #84 Bangladesh",
+          "Top ten universities in Bangladesh for RMG-sector education"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) of Bangladesh",
+          "Institution of Textile Engineers and Technologists (ITET)",
+          "Association of Commonwealth Universities (ACU)"
+        ],
+        "vision": "To be a 'Center of Excellence' in higher education relating to RMG, producing technically competent human resources for Apparel, Textile and allied sectors.",
+        "contact": {
+          "phone": "+880-2-8919986, Hotline: 09606808080",
+          "email": "info@buft.edu.bd",
+          "address": "Nishatnagar, Turag, Dhaka-1230, Bangladesh"
+        },
+        "key_facts": [
+          "Founded by BGMEA (Bangladesh Garment Manufacturers and Exporters Association)",
+          "8.5-acre green campus with 500,000 sq. ft. building",
+          "43 state-of-the-art labs",
+          "Smoke-free, politics-free campus",
+          "30+ international collaborations",
+          "23 academic programs",
+          "Chairman: Faruque Hassan, VC: Dr. Ayub Nabi Khan"
+        ]
+      },
+      {
+        "name": "Bangladesh University of Professionals",
+        "abbreviation": "BUP",
+        "established": "5 June 2008",
+        "type": "public",
+        "location": "Mirpur Cantonment, Dhaka-1216, Bangladesh",
+        "website": "https://bup.edu.bd/",
+        "students_count": "10,000+",
+        "faculty_count": "710+ (241 permanent + 273 adjunct)",
+        "departments_count": 18,
+        "schools_faculties": [
+          "Faculty of Arts & Social Sciences (FASS)",
+          "Faculty of Security & Strategic Studies (FSSS)",
+          "Faculty of Science & Technology (FST)",
+          "Faculty of Business Studies (FBS)",
+          "Faculty of Medical Studies (FMS)",
+          "Centre for Modern Languages (CML)",
+          "Centre for Higher Studies and Research (CHSR)"
+        ],
+        "institutes": null,
+        "research_centers": null,
+        "programs_offered": [
+          "BBA, MBA",
+          "English, Economics, Sociology, Development Studies, Public Administration, IR",
+          "Mass Communication & Journalism",
+          "Law (LLB, LLM)",
+          "CSE, Environmental Science, Disaster & Human Security Management",
+          "Public Health (MPH)",
+          "Cyber Security, Peace Conflict & Human Rights",
+          "MPhil, PhD"
+        ],
+        "rankings": [
+          "UGC Annual Performance Agreement: 5th among 46 public universities (2021-2023)",
+          "EduRank 2026: #22 in Bangladesh"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) of Bangladesh",
+          "31st public university under BUP Act 2009",
+          "Affiliated with 55+ military educational institutes"
+        ],
+        "vision": "To emerge as a leading university for both professionals and general students through need-based education and research with global perspective.",
+        "contact": {
+          "phone": "+8809666790799",
+          "email": "info@bup.edu.bd",
+          "address": "Mirpur Cantonment, Dhaka-1216, Bangladesh"
+        },
+        "key_facts": [
+          "Operated by Bangladesh Armed Forces",
+          "Only session-jam-free public university in Bangladesh",
+          "Zero-tolerance for student politics, ragging, violence",
+          "64-acre campus in Mirpur Cantonment",
+          "55+ affiliated institutes across country",
+          "171 PhD holders on faculty",
+          "Students from both civil and military backgrounds"
+        ]
+      },
+      {
+        "name": "United International University",
+        "abbreviation": "UIU",
+        "established": "2003",
+        "type": "private",
+        "location": "United City, Madani Avenue, Badda, Dhaka 1212, Bangladesh",
+        "website": "https://www.uiu.ac.bd/",
+        "students_count": "~7,000+",
+        "faculty_count": "~420 (320 full-time + 100 adjunct)",
+        "departments_count": 11,
+        "schools_faculties": [
+          "School of Business and Economics (SoBE)",
+          "School of Science and Engineering (SoSE)",
+          "School of Humanities and Social Sciences (SoHS)",
+          "School of Life Sciences (SoLS)"
+        ],
+        "institutes": "Institute of Natural Sciences",
+        "research_centers": null,
+        "programs_offered": [
+          "CSE, Data Science, EEE, Civil Engineering",
+          "BBA, MBA, Executive MBA",
+          "Economics, English, Media Studies & Journalism",
+          "Environment & Development Studies",
+          "Pharmacy, Biotechnology & Genetic Engineering",
+          "MSc in CSE, Master in Development Studies"
+        ],
+        "rankings": [
+          "QS World University Rankings 2026: #1401+",
+          "QS Asia 2026: #651 in Asia",
+          "THE Impact Rankings: #401-600 (2nd in Bangladesh)",
+          "UIU Mars Rover Team: 3rd globally, 1st in Asia (URC 2026)"
+        ],
+        "accreditation": [
+          "University Grants Commission (UGC) Bangladesh",
+          "ACBSP (Business School, 2019-2029)",
+          "ACCA (BBA in AIS)",
+          "IEB (engineering programs)",
+          "CIMA, IIA"
+        ],
+        "vision": "To become the center of excellence in teaching, learning and research in the South Asian region.",
+        "contact": {
+          "phone": "09604 848848",
+          "email": "Info@uiu.ac.bd",
+          "address": "United City, Madani Avenue, Badda, Dhaka 1212, Bangladesh"
+        },
+        "key_facts": [
+          "Founded by United Group, a major Bangladeshi conglomerate",
+          "Started with 76 students, now 7,000+",
+          "8.25-acre campus at United City, Madani Avenue",
+          "First BD university with Mars Rover Team (UMRT)",
+          "World Champion at International Blockchain Olympiad 2023",
+          "Three faculty members in World's Top 2% Scientists list",
+          "Sponsored research budget exceeds 100 Million BDT",
+          "Hosts one of largest job fairs in Bangladesh (100+ employers)"
+        ]
+      }
+    ]
+  }
+}
